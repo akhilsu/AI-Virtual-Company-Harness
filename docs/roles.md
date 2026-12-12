@@ -63,4 +63,5 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 
 | Role | Agent | Access |
 | --- | --- | --- |
+| [DevOps Engineer](../roles/devops-engineer.toml) | `avc-devops-engineer` | implementation |
 | [Platform Engineer](../roles/platform-engineer.toml) | `avc-platform-engineer` | implementation |

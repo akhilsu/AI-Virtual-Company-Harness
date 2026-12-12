@@ -4,6 +4,7 @@
 import argparse
 import json
 import re
+import stat
 import sys
 import tomllib
 from pathlib import Path
@@ -166,6 +167,17 @@ def sync(root, check):
     return len(expected)
 
 
+def redirects_path(path):
+    try:
+        info = path.lstat()
+    except (FileNotFoundError, NotADirectoryError):
+        return False
+    return (
+        stat.S_ISLNK(info.st_mode)
+        or (sys.platform == "win32" and info.st_reparse_tag == stat.IO_REPARSE_TAG_MOUNT_POINT)
+    )
+
+
 def install(source, destination, client, apply):
     destination = destination.expanduser().resolve(strict=True)
     if not destination.is_dir():
@@ -181,9 +193,9 @@ def install(source, destination, client, apply):
         if not any(directory in relative.parents for directory in directories):
             continue
         target = destination / relative
-        parents = [destination / parent for parent in relative.parents]
-        if target.is_symlink() or any(parent.is_symlink() for parent in parents):
-            conflicts.append(f"{relative} (symbolic link in destination path)")
+        parents = [destination / parent for parent in reversed(relative.parents)]
+        if any(redirects_path(path) for path in [*parents, target]):
+            conflicts.append(f"{relative} (symbolic link or directory junction in destination path)")
             continue
         if any(parent.exists() and not parent.is_dir() for parent in parents):
             conflicts.append(f"{relative} (parent path is not a directory)")

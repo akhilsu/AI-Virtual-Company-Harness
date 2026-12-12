@@ -1,6 +1,8 @@
 import io
 import json
+import os
 import re
+import subprocess
 import tempfile
 import tomllib
 import unittest
@@ -98,6 +100,13 @@ class InstallationTests(unittest.TestCase):
         self.assertFalse((self.project / ".codex").exists())
         self.assertEqual(conflict.read_text(encoding="utf-8"), "Keep my local agent.")
 
+    def test_non_directory_parent_refuses_installation(self):
+        conflict = self.project / ".claude"
+        conflict.write_text("Existing file", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "parent path is not a directory"):
+            self.install(apply=True)
+        self.assertFalse((self.project / ".codex").exists())
+
     def test_symbolic_link_refuses_installation(self):
         with tempfile.TemporaryDirectory() as outside:
             try:
@@ -105,6 +114,21 @@ class InstallationTests(unittest.TestCase):
             except (OSError, NotImplementedError) as exc:
                 self.skipTest(f"Cannot create symbolic links: {exc}")
             with self.assertRaisesRegex(ValueError, "symbolic link"):
+                self.install(apply=True)
+            self.assertEqual(list(Path(outside).iterdir()), [])
+            self.assertFalse((self.project / ".codex").exists())
+
+
+    @unittest.skipUnless(os.name == "nt", "Windows directory junctions require NTFS")
+    def test_directory_junction_refuses_installation(self):
+        with tempfile.TemporaryDirectory() as outside:
+            subprocess.run(
+                ["cmd.exe", "/d", "/c", "mklink", "/j", ".claude", outside],
+                cwd=self.project,
+                capture_output=True,
+                check=True,
+            )
+            with self.assertRaisesRegex(ValueError, "directory junction"):
                 self.install(apply=True)
             self.assertEqual(list(Path(outside).iterdir()), [])
             self.assertFalse((self.project / ".codex").exists())

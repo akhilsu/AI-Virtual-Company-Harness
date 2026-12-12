@@ -13,7 +13,7 @@ python3 scripts/harness.py install "/path/to/project" --client both --apply
 
 On Windows, if Python was installed with the Python launcher, use `py -3 scripts/harness.py install "C:\path\to\project" --client both` and repeat with `--apply`. On any platform use an interpreter at version 3.11 or newer.
 
-The installer prints every new path, skips identical files, and reports differing files before writing anything. Review conflicts in your project, including local customizations, before applying. It leaves client settings and repository instruction files untouched.
+The installer prints every new path, skips identical files, and reports differing files before writing anything. Review conflicts in your project, including local customizations, before applying. The installer also reports a conflict when a symbolic link or Windows directory junction redirects one of its destination paths. It leaves client settings and repository instruction files untouched.
 
 ### Copy individual files
 

@@ -45,5 +45,6 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | [Application Security Engineer](../roles/application-security-engineer.toml) | `avc-application-security-engineer` | advisory |
 | [Code Reviewer](../roles/code-reviewer.toml) | `avc-code-reviewer` | advisory |
 | [Performance Engineer](../roles/performance-engineer.toml) | `avc-performance-engineer` | advisory |
+| [Privacy Engineer](../roles/privacy-engineer.toml) | `avc-privacy-engineer` | advisory |
 | [QA Engineer](../roles/qa-engineer.toml) | `avc-qa-engineer` | advisory |
 | [Test Automation Engineer](../roles/test-automation-engineer.toml) | `avc-test-automation-engineer` | implementation |

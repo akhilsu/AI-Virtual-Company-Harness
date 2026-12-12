@@ -30,6 +30,7 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | Role | Agent | Access |
 | --- | --- | --- |
 | [Backend Engineer](../roles/backend-engineer.toml) | `avc-backend-engineer` | implementation |
+| [Developer Experience Engineer](../roles/developer-experience-engineer.toml) | `avc-developer-experience-engineer` | implementation |
 | [Frontend Engineer](../roles/frontend-engineer.toml) | `avc-frontend-engineer` | implementation |
 | [Full-Stack Engineer](../roles/fullstack-engineer.toml) | `avc-fullstack-engineer` | implementation |
 | [Integration Engineer](../roles/integration-engineer.toml) | `avc-integration-engineer` | implementation |

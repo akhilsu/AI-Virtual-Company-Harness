@@ -67,3 +67,9 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | [Platform Engineer](../roles/platform-engineer.toml) | `avc-platform-engineer` | implementation |
 | [Release Manager](../roles/release-manager.toml) | `avc-release-manager` | advisory |
 | [Site Reliability Engineer](../roles/site-reliability-engineer.toml) | `avc-site-reliability-engineer` | advisory |
+
+## Customer and business operations
+
+| Role | Agent | Access |
+| --- | --- | --- |
+| [Technical Writer](../roles/technical-writer.toml) | `avc-technical-writer` | implementation |

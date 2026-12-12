@@ -18,6 +18,7 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 
 | Role | Agent | Access |
 | --- | --- | --- |
+| [Accessibility Specialist](../roles/accessibility-specialist.toml) | `avc-accessibility-specialist` | advisory |
 | [Business Analyst](../roles/business-analyst.toml) | `avc-business-analyst` | advisory |
 | [Product Designer](../roles/product-designer.toml) | `avc-product-designer` | advisory |
 | [Product Manager](../roles/product-manager.toml) | `avc-product-manager` | advisory |

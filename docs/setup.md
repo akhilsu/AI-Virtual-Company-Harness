@@ -34,7 +34,9 @@ To uninstall, remove the harness's `avc-*` agent files and `virtual-company` ski
 
 1. Open your project in a new local desktop chat, or run `codex` from its root in a terminal.
 2. Invoke `$virtual-company`, select the skill if prompted, and append a request such as `review the changed validation rules and list regression risks`. You can also invoke the skill from the client's skill picker.
-3. To use one agent directly, ask `Use the avc-code-reviewer subagent to review the current diff. Report issues with file references.` Inspect the subagent activity in the client. In the CLI you can use `/subagents`.
+3. If the session can select a named custom agent, ask `Use the avc-code-reviewer subagent to review the current diff. Report issues with file references.` Inspect the subagent activity in the client. In the CLI you can use `/subagents`.
+
+Some Codex sessions can spawn subagents without exposing custom-agent selection. In those sessions, use `$virtual-company role avc-code-reviewer` for a separate subagent that receives the role instructions in its task. Look for the workflow's report of how the role ran.
 
 When the client asks about project trust, confirm only after reviewing the files you have installed in the project. Advisory Codex roles are instructed to do read-only work. Codex custom agents inherit the parent session's sandbox. For enforced read-only work in the CLI, start the entire session with `codex --sandbox read-only`.
 
@@ -57,6 +59,6 @@ Claude Code advisory agents have `Read`, `Grep`, and `Glob`. Pass relevant diffs
 | Skill or agent is missing | Confirm the exact paths above, including the leading dot. Open a fresh local session from the project root and check client version, project trust, and managed restrictions. |
 | The installer reports a conflict | Compare your project file to the incoming file. The preview prints the path so you can retain or merge your changes. |
 | Review agent did not see a change | Specify the diff or commit range in your request. Ask the coordinator to pass it, its affected paths, and acceptance criteria to the reviewer. |
-| The client reports it worked inline | Native delegation may be limited by the client, settings, or session. Use the role directly or continue with the coordinator's inline result and disclose which checks lack independent review. |
+| The client reports a generic subagent or inline work | The current session controls custom role selection and delegation. A generic subagent is a separate worker given the role instructions. Inline review is performed by the coordinator. Use the reported mode to decide whether further review is needed. |
 | Shell checks need permission | Use the client's normal approval flow after reviewing the command and target. For advisory work, provide the redacted result yourself. |
 | The workflow used too much context | Ask for one named role and supply a small set of files or a focused diff. |

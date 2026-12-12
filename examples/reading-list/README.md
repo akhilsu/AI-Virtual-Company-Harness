@@ -19,7 +19,7 @@ Open a local Codex or Claude Code session from the harness root. Prefix this pro
 
 > plan Add an optional --unread-only flag to the CLI in examples/reading-list. Keep the output unchanged without the flag. With the flag, include entries whose read value is false, in the original order. Add tests for mixed and all-read lists. Scope the work to the example directory and wait for my build request.
 
-Look for the product manager's acceptance criteria and the technical lead's file-level plan. Confirm in the client that subagents actually ran, or look for an explicit inline result if delegation was unavailable. Review the plan before sending the next request with the same client prefix.
+Look for the product manager's acceptance criteria and the technical lead's file-level plan. Check the client activity and the report to see whether roles ran as named custom agents, generic subagents with role instructions, or inline. Review the plan before sending the next request with the same client prefix.
 
 > build Implement the approved --unread-only plan in examples/reading-list. Run the example's unittest suite and ask the code reviewer to inspect the diff after implementation. Leave Git writes and publishing pending.
 

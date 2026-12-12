@@ -24,3 +24,9 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | [Product Manager](../roles/product-manager.toml) | `avc-product-manager` | advisory |
 | [Product Owner](../roles/product-owner.toml) | `avc-product-owner` | advisory |
 | [UX Researcher](../roles/ux-researcher.toml) | `avc-ux-researcher` | advisory |
+
+## Architecture and engineering
+
+| Role | Agent | Access |
+| --- | --- | --- |
+| [Software Architect](../roles/software-architect.toml) | `avc-software-architect` | advisory |

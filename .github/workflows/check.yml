@@ -1,0 +1,24 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verify generated agent definitions
+        run: python3 scripts/harness.py check
+      - name: Test agent definitions and installation
+        run: python3 -m unittest discover -s tests -v
+      - name: Test the demo baseline
+        run: python3 -m unittest discover -s examples/reading-list -v

@@ -37,3 +37,9 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | [Mobile Engineer](../roles/mobile-engineer.toml) | `avc-mobile-engineer` | implementation |
 | [Software Architect](../roles/software-architect.toml) | `avc-software-architect` | advisory |
 | [Technical Lead](../roles/tech-lead.toml) | `avc-tech-lead` | advisory |
+
+## Quality and security
+
+| Role | Agent | Access |
+| --- | --- | --- |
+| [Code Reviewer](../roles/code-reviewer.toml) | `avc-code-reviewer` | advisory |

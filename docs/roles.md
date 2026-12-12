@@ -29,5 +29,6 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 
 | Role | Agent | Access |
 | --- | --- | --- |
+| [Full-Stack Engineer](../roles/fullstack-engineer.toml) | `avc-fullstack-engineer` | implementation |
 | [Software Architect](../roles/software-architect.toml) | `avc-software-architect` | advisory |
 | [Technical Lead](../roles/tech-lead.toml) | `avc-tech-lead` | advisory |

@@ -9,8 +9,8 @@ Install and sign in to a current version of [Codex](https://learn.chatgpt.com/do
 Clone the harness. To try it immediately, launch your client from that clone and use the [runnable demo](examples/reading-list/README.md).
 
 ```sh
-git clone https://github.com/akhilsu/ai-virtual-company-harness.git
-cd ai-virtual-company-harness
+git clone https://github.com/akhilsu/AI-Virtual-Company-Harness.git
+cd AI-Virtual-Company-Harness
 ```
 
 To use the harness in an existing project, first preview the new files, then install them. Replace `/path/to/your/project` and choose `codex`, `claude`, or `both`.

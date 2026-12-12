@@ -72,6 +72,7 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 
 | Role | Agent | Access |
 | --- | --- | --- |
+| [Compliance Specialist](../roles/compliance-specialist.toml) | `avc-compliance-specialist` | advisory |
 | [Customer Success Manager](../roles/customer-success-manager.toml) | `avc-customer-success-manager` | advisory |
 | [Product Marketing Manager](../roles/product-marketing-manager.toml) | `avc-product-marketing-manager` | advisory |
 | [Sales Engineer](../roles/sales-engineer.toml) | `avc-sales-engineer` | advisory |

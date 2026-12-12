@@ -55,4 +55,5 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | --- | --- | --- |
 | [Analytics Engineer](../roles/analytics-engineer.toml) | `avc-analytics-engineer` | implementation |
 | [Data Engineer](../roles/data-engineer.toml) | `avc-data-engineer` | implementation |
+| [Data Scientist](../roles/data-scientist.toml) | `avc-data-scientist` | advisory |
 | [Database Engineer](../roles/database-engineer.toml) | `avc-database-engineer` | implementation |

@@ -13,3 +13,9 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | [Project Manager](../roles/project-manager.toml) | `avc-project-manager` | advisory |
 | [Scrum Master](../roles/scrum-master.toml) | `avc-scrum-master` | advisory |
 | [Technical Program Manager](../roles/technical-program-manager.toml) | `avc-technical-program-manager` | advisory |
+
+## Product and design
+
+| Role | Agent | Access |
+| --- | --- | --- |
+| [Product Manager](../roles/product-manager.toml) | `avc-product-manager` | advisory |

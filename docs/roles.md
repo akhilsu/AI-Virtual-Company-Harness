@@ -19,3 +19,4 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | Role | Agent | Access |
 | --- | --- | --- |
 | [Product Manager](../roles/product-manager.toml) | `avc-product-manager` | advisory |
+| [Product Owner](../roles/product-owner.toml) | `avc-product-owner` | advisory |

@@ -178,16 +178,14 @@ def install(source, destination, client, apply):
     unchanged = 0
 
     for relative, content in expected.items():
-        if relative.parent not in directories and not any(
-            parent in directories for parent in relative.parents
-        ):
+        if not any(directory in relative.parents for directory in directories):
             continue
         target = destination / relative
-        prefixes = [*reversed(target.relative_to(destination).parents), relative]
-        if any((destination / prefix).is_symlink() for prefix in prefixes):
+        parents = [destination / parent for parent in relative.parents]
+        if target.is_symlink() or any(parent.is_symlink() for parent in parents):
             conflicts.append(f"{relative} (symbolic link in destination path)")
             continue
-        if any(parent.exists() and not parent.is_dir() for parent in target.parents if parent != destination):
+        if any(parent.exists() and not parent.is_dir() for parent in parents):
             conflicts.append(f"{relative} (parent path is not a directory)")
             continue
         data = content.encode("utf-8")

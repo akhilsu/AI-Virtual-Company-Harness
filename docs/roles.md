@@ -30,3 +30,4 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | Role | Agent | Access |
 | --- | --- | --- |
 | [Software Architect](../roles/software-architect.toml) | `avc-software-architect` | advisory |
+| [Technical Lead](../roles/tech-lead.toml) | `avc-tech-lead` | advisory |

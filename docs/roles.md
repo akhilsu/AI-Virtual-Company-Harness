@@ -9,3 +9,4 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | Role | Agent | Access |
 | --- | --- | --- |
 | [Chief Technology Officer](../roles/chief-technology-officer.toml) | `avc-chief-technology-officer` | advisory |
+| [Engineering Manager](../roles/engineering-manager.toml) | `avc-engineering-manager` | advisory |

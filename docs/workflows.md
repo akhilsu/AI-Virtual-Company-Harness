@@ -16,6 +16,8 @@ For cross-layer changes, ask for a plan first, then use build after reviewing it
 
 ## Supply evidence for handoffs
 
+A handoff is what one worker passes to the next. For a review, give the reviewer the actual patch, called a diff, and the behavior the change is meant to preserve. The reviewer returns findings that the coordinator can verify.
+
 A handoff should include the assignment, scope, relevant files or diff, acceptance criteria, expected output, and any limits on edits or tool use. Use direct questions when a decision requires domain expertise.
 
 A useful review result gives the location of a defect, the conditions that trigger it, why it matters, and how to verify the intended behavior. Treat tests as evidence only when the report records what ran and what happened. A separate specialist review still leaves the human maintainer responsible for acceptance.

@@ -1,6 +1,6 @@
 # AI Virtual Company Harness
 
-A team of 42 software-company agents you can use in **Codex** or **Claude Code**. Ask a product manager to scope a ticket, hand work to an engineer, get an independent review, or prepare a release checklist from your project. The clients run the agents in their existing sessions, using your project context and permissions.
+Reusable software engineering workflows and 42 role definitions for **Codex** and **Claude Code**. Scope a ticket, hand work to an engineer, get a separate code review, or prepare a release checklist in your project. Your client runs the agents and applies its configured permissions.
 
 ## Quick start
 
@@ -28,6 +28,16 @@ Start a fresh local client session at the root of **your project**. In Codex des
 | Claude Code | `claude` in a terminal | `/virtual-company plan Add an export option for the existing report. Include acceptance criteria and a test plan.` |
 
 See the [setup guide](docs/setup.md) for Windows, copying files without Python, direct agent invocation, updates, and troubleshooting.
+
+## What the terms mean
+
+- An **agent** is the AI assistant working through a task with tools supplied by the client. A **subagent** is a separate worker the main assistant can assign a specific job to, such as reviewing a patch.
+- A **role** is a reusable job description with a task focus, instructions, and, where the client supports it, tool limits. The 42 roles are available to choose from when you need them.
+- The **harness** is this project's collection of role definitions and instructions for assigning work, passing it between agents, and checking the result. Codex and Claude Code provide the runtime that executes those instructions.
+- A **skill** is a packaged workflow you can invoke from your client. Use the `virtual-company` skill for jobs such as turning a ticket into a plan or getting a review after a build.
+- A **sandbox** is a client control that limits where tools can act. The harness asks agents to pause before shared or external actions. The client enforces its own permissions.
+
+[Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) · [Claude Code subagents](https://code.claude.com/docs/en/sub-agents)
 
 ## Everyday engineering tasks
 

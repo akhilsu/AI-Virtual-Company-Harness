@@ -72,5 +72,6 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 
 | Role | Agent | Access |
 | --- | --- | --- |
+| [Customer Success Manager](../roles/customer-success-manager.toml) | `avc-customer-success-manager` | advisory |
 | [Support Engineer](../roles/support-engineer.toml) | `avc-support-engineer` | advisory |
 | [Technical Writer](../roles/technical-writer.toml) | `avc-technical-writer` | implementation |

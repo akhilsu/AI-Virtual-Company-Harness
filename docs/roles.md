@@ -11,4 +11,5 @@ Use the same agent names in Codex and Claude Code. Advisory roles return finding
 | [Chief Technology Officer](../roles/chief-technology-officer.toml) | `avc-chief-technology-officer` | advisory |
 | [Engineering Manager](../roles/engineering-manager.toml) | `avc-engineering-manager` | advisory |
 | [Project Manager](../roles/project-manager.toml) | `avc-project-manager` | advisory |
+| [Scrum Master](../roles/scrum-master.toml) | `avc-scrum-master` | advisory |
 | [Technical Program Manager](../roles/technical-program-manager.toml) | `avc-technical-program-manager` | advisory |
